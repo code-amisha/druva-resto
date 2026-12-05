@@ -1,4 +1,11 @@
-# Druva Resto
+
+## Screenshots
+
+### Desktop
+![Desktop home page](screenshots/desktop-home.png)
+
+### Mobile
+<img src="screenshots/mobile-home.png" width="300" alt="Mobile home page"># Druva Resto
 A restaurant website concept for Pune, built with HTML, CSS and JavaScript.
 
 **Features:** menu tabs, gallery, reservation form (demo only), map, animations, responsive layout.
