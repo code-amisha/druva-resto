@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Druva Resto | Fine Dining in Pune</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Inter:wght@400;600&display=swap"
+    rel="stylesheet">
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <a href="#home" class="logo">Druva <em>Resto</em></a>
+    <button type="button" class="toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav"><a href="#menu">Menu</a><a href="#about">Our Story</a><a href="#contact">Visit</a><a href="#gallery">Gallery</a><a href="#reserve"
+        class="btn">Reserve</a></nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero" style="--img:url('images/hero.jpg')">
+      <p class="eyebrow">Pune, Maharashtra</p>
+      <h1>Where Maharashtra<br>meets the evening</h1>
+      <p>Regional flavours, slow cooking and a warm table.</p>
+      <div class="actions"><a href="#reserve" class="btn">Book a Table</a><a href="#menu" class="btn ghost">Explore
+          Menu</a></div>
+    </section>
+
+    <section id="menu">
+      <p class="eyebrow">The Menu</p>
+      <h2>Crafted with care</h2>
+      <div class="tabs"><button type="button" data-filter="starters" aria-pressed="true">Starters</button><button
+          type="button" data-filter="mains" aria-pressed="false">Mains</button><button type="button"
+          data-filter="desserts" aria-pressed="false">Desserts</button><button type="button" data-filter="drinks"
+          aria-pressed="false">Drinks</button></div>
+      <div class="grid">
+
+        <article class="card reveal" data-cat="starters">
+          <div class="photo" style="--img:url('images/tandoori-paneer-tikka.jpg')" role="img"
+            aria-label="Tandoori Paneer Tikka"></div>
+          <div class="card-body">
+            <div class="row">
+              <h3>Tandoori Paneer Tikka</h3><span>&#8377;380</span>
+            </div>
+            <p>Charred cottage cheese, mint chutney</p>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="starters">
+          <div class="photo" style="--img:url('images/kothimbir-vadi.jpg')" role="img" aria-label="Kothimbir Vadi">
+          </div>
+          <div class="card-body">
+            <div class="row">
+              <h3>Kothimbir Vadi</h3><span>&#8377;260</span>
+            </div>
+            <p>Crisp coriander cakes, a Maharashtrian classic</p>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="starters">
+          <div class="photo" style="--img:url('images/malvani-prawns.jpg')" role="img" aria-label="Malvani Prawns">
+          </div>
+          <div class="card-body">
+            <div class="row">
+              <h3>Malvani Prawns</h3><span>&#8377;520</span>
+            </div>
+            <p>Coconut and red chilli masala</p>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="mains">
+          <div class="photo" style="--img:url('images/dal-druva.jpg')" role="img" aria-label="Dal Druva"></div>
+          <div class="card-body">
+            <div class="row">
+              <h3>Dal Druva</h3><span>&#8377;360</span>
+            </div>
+            <p>Black lentils slow-cooked with butter</p>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="mains">
+          <div class="photo" style="--img:url('images/kolhapuri-chicken.jpg')" role="img"
+            aria-label="Kolhapuri Chicken"></div>
+          <div class="card-body">
+            <div class="row">
+              <h3>Kolhapuri Chicken</h3><span>&#8377;480</span>
+            </div>
+            <p>Fiery gravy with roasted spices</p>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="mains">
+          <div class="photo" style="--img:url('images/bharli-vangi.jpg')" role="img" aria-label="Bharli Vangi"></div>
+          <div class="card-body">
+            <div class="row">
+              <h3>Bharli Vangi</h3><span>&#8377;340</span>
+            </div>
+            <p>Stuffed baby brinjal, peanut masala</p>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="desserts">
+          <div class="photo" style="--img:url('images/puran-poli.jpg')" role="img" aria-label="Puran Poli"></div>
+          <div class="card-body">
+            <div class="row">
+              <h3>Puran Poli</h3><span>&#8377;220</span>
+            </div>
+            <p>Sweet lentil flatbread with ghee</p>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="desserts">
+          <div class="photo" style="--img:url('images/alphonso-shrikhand.jpg')" role="img"
+            aria-label="Alphonso Shrikhand"></div>
+          <div class="card-body">
+            <div class="row">
+              <h3>Alphonso Shrikhand</h3><span>&#8377;240</span>
+            </div>
+            <p>Hung curd, mango, saffron</p>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="desserts">
+          <div class="photo" style="--img:url('images/modak.jpg')" role="img" aria-label="Modak"></div>
+          <div class="card-body">
+            <div class="row">
+              <h3>Modak</h3><span>&#8377;210</span>
+            </div>
+            <p>Steamed dumplings, coconut and jaggery</p>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="drinks">
+          <div class="photo" style="--img:url('images/sol-kadhi.jpg')" role="img" aria-label="Sol Kadhi"></div>
+          <div class="card-body">
+            <div class="row">
+              <h3>Sol Kadhi</h3><span>&#8377;150</span>
+            </div>
+            <p>Kokum and coconut cooler</p>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="drinks">
+          <div class="photo" style="--img:url('images/masala-chaas.jpg')" role="img" aria-label="Masala Chaas"></div>
+          <div class="card-body">
+            <div class="row">
+              <h3>Masala Chaas</h3><span>&#8377;120</span>
+            </div>
+            <p>Spiced buttermilk</p>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="drinks">
+          <div class="photo" style="--img:url('images/kokum-fizz.jpg')" role="img" aria-label="Kokum Fizz"></div>
+          <div class="card-body">
+            <div class="row">
+              <h3>Kokum Fizz</h3><span>&#8377;180</span>
+            </div>
+            <p>Kokum, lime, soda</p>
+          </div>
+        </article>
+
+      </div>
+
+    </section>
+    <section id="about" class="split">
+      <div class="photo tall reveal" style="--img:url('images/interior.jpg')" role="img" aria-label="Dining room"></div>
+      <div class="story reveal">
+        <p class="eyebrow">Our Story</p>
+        <h2>Rooted like druva grass</h2>
+        <p>Druva is the humble grass offered with <mark>devotion</mark> in Maharashtrian homes. We bring that same
+          feeling to our table, where <mark>simple ingredients</mark> are treated with love.</p>
+        <p>Come as a guest and sit like <mark>family</mark>. Enjoy soft evening light, unhurried service and recipes
+          inspired by <mark>Konkan, Kolhapur and Pune</mark>.</p>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <p class="eyebrow">Gallery</p>
+      <h2>From Our Table</h2>
+      <div class="gallery">
+        <img src="images/tandoori-paneer-tikka.jpg" alt="Tandoori paneer tikka" loading="lazy">
+        <img src="images/kolhapuri-chicken.jpg" alt="Kolhapuri chicken" loading="lazy">
+        <img src="images/puran-poli.jpg" alt="Puran poli" loading="lazy">
+        <img src="images/modak.jpg" alt="Modak" loading="lazy">
+        <img src="images/sol-kadhi.jpg" alt="Sol kadhi" loading="lazy">
+        <img src="images/interior.jpg" alt="Restaurant interior" loading="lazy">
+      </div>
+    </section>
+
+    <section id="reserve">
+      <p class="eyebrow">Reservations</p>
+      <h2>Save your table</h2>
+      <div class="book-wrap">
+        <form id="booking" class="reveal">
+          <label>Name<input name="name" required autocomplete="name"></label>
+          <label>Phone<input name="phone" type="tel" pattern="[0-9]{10}" title="10 digit number" required></label>
+          <label>Date<input name="date" type="date" required></label>
+          <label>Time<input name="time" type="time" min="12:00" max="22:30" required></label>
+          <label class="full">Guests<select name="guests">
+              <option>1</option>
+              <option selected>2</option>
+              <option>3</option>
+              <option>4</option>
+              <option>5</option>
+              <option>6</option>
+            </select></label>
+          <button class="btn full">Request Reservation</button>
+          <p id="msg" class="full" role="status"></p>
+        </form>
+
+        <aside class="offers">
+          <p class="eyebrow">Limited Time</p>
+          <h3>Today's Specials</h3>
+          <div class="offer"><strong>15% off dinner</strong>On tables booked before 7 PM</div>
+          <div class="offer"><strong>Free Sol Kadhi</strong>With any two main dishes</div>
+          <div class="offer"><strong>Dessert of the day</strong>Puran Poli at &#8377;180</div>
+          <small>Sample offers for a design concept.</small>
+        </aside>
+
+      </div>
+
+    </section>
+    <section id="contact" class="split">
+      <div class="visit reveal">
+        <p class="eyebrow">Visit Us</p>
+        <h2>Find your way</h2>
+        <p><strong>Address:</strong> Sample Address, FC Road, Pune, Maharashtra 411004</p>
+        <p><strong>Phone:</strong> +91 XXXXX XXXXX (sample)</p>
+        <p><strong>Email:</strong> <a href="mailto:hello@example.com">hello@example.com</a></p>
+        <p><strong>Hours:</strong> Daily, 12:00 PM to 11:00 PM</p>
+      </div>
+      <iframe class="reveal" title="Map of Pune" loading="lazy"
+        src="https://www.google.com/maps?q=FC+Road,Pune&output=embed"></iframe>
+    </section>
+
+  </main>
+ <footer>
+  <div class="foot">
+    <div>
+      <a href="#home" class="logo">Druva <em>Resto</em></a>
+      <p>Where Maharashtra meets the evening.</p>
+    </div>
+    <div>
+      <h3>Explore</h3>
+      <a href="#menu">Menu</a>
+      <a href="#about">Our Story</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Visit</a>
+    </div>
+    <div>
+      <h3>Opening Hours</h3>
+      <p>Daily<br>12:00 PM to 11:00 PM</p>
+      <a href="#reserve" class="btn">Book a Table</a>
+    </div>
+  </div>
+  <p class="copy">&copy; 2026 Druva Resto &middot; A design concept project &middot; Food and interior images are AI-generated, for illustration only.</p>
+</footer>
+  <script src="script.js"></script>
+</body>
+
+</html>
